@@ -1,0 +1,17 @@
+output_files/
+db/
+incremental_db/
+*.jdi
+*.pin
+*.smsg
+*.summary
+*.rpt
+*.sof
+*.pof
+*.rbf
+*.qws
+*.qdb
+__pycache__/
+*.pyc
+*.png
+*.pdf
